@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Answers | Блокнот для аудирования на Windows</title>
-<meta name="description" content="Записывайте ответы на 40 вопросов, отмечайте сложные задания и следите за результатами тренировок в Answers для Windows.">
+<title>Answers | Listening practice notebook</title>
+<meta name="description" content="Record your answers to 40 questions, star tricky ones and track your progress.">
 <link rel="icon" href="Square150x150Logo.png">
 <style>
 *{box-sizing:border-box}
@@ -44,32 +44,43 @@ dialog img{display:block;max-width:96vw;max-height:94vh;cursor:zoom-out}
 dialog button{position:fixed;top:8px;right:8px;background:#333;color:white;font-size:22px}
 @media(max-width:900px){.wave{display:none}.hero{padding-block:48px 40px}}
 @media(max-width:640px){header{padding:16px 0}.brand{font-size:20px}nav a{font-size:0;gap:0;padding:10px}.hero{padding:40px 16px 32px}h1{font-size:clamp(34px,9vw,48px)}p{margin:16px auto 24px}small{font-size:12px}.switch{width:100%;gap:0}button{flex:1;padding:10px 4px;font-size:12px}.switch button{min-height:44px}#preview{border-radius:8px}dialog img{max-width:none;max-height:none;width:1100px}footer{font-size:12px}}
+
+select{color:#eee;border:1px solid #353535;background:#1c1c1c;border-radius:10px;padding:10px;font:inherit;cursor:pointer;min-height:42px}
+nav span{margin:0 8px}
+h1,.hero p{max-width:min(66vw,920px);overflow-wrap:anywhere}
+.hero p{max-width:min(65vw,620px)}
+html:is([dir=rtl],[lang=hi],[lang=zh-Hans]) h1{letter-spacing:normal;line-height:1.4}
+html[lang=ur] :is(button,select,a,p,small){line-height:2}
+@media(max-width:900px){h1,.hero p{max-width:100%}}
+@media(max-width:760px){nav span{display:none}nav a{font-size:0;gap:0;padding:10px}}
+@media(max-width:540px){.switch{display:grid;grid-template-columns:1fr 1fr}.brand{gap:4px}select{max-width:31vw;padding:6px}nav{gap:4px}.download{padding:16px}.download svg{flex:none}}
+@media(max-width:370px){.brand{font-size:0}}
 </style>
 <header>
 <div class="brand"><img src="Square150x150Logo.png" alt="" width="36" height="36">answers</div>
-<nav aria-label="Поддержка"><span>Поддержка</span>
-<a href="mailto:answerslisteningsupport@gmail.com" title="answerslisteningsupport@gmail.com" aria-label="Написать в поддержку по почте"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>Почта</a>
-<a href="https://t.me/answers_listening_support" title="@answers_listening_support" aria-label="Написать в поддержку в Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 11 22 3l-6 18-5-7-9-3Zm9 3L22 3"/></svg>Telegram</a>
+<nav aria-label="Support"><select aria-label="Language"><option lang="en" value="en">English</option><option lang="ru" value="ru">Русский</option><option lang="zh-Hans" value="zh-Hans">简体中文</option><option lang="hi" value="hi">हिन्दी</option><option lang="ar" value="ar">العربية</option><option lang="es" value="es">Español</option><option lang="vi" value="vi">Tiếng Việt</option><option lang="ur" value="ur">اردو</option></select><span>Support</span>
+<a href="mailto:answerslisteningsupport@gmail.com" title="answerslisteningsupport@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>Email</a>
+<a href="https://t.me/answers_listening_support" title="@answers_listening_support" aria-label="Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 11 22 3l-6 18-5-7-9-3Zm9 3L22 3"/></svg>Telegram</a>
 </nav></header>
 <main>
 <section class="hero">
 <div class="wave" aria-hidden="true"></div>
-<h1>Блокнот для аудирования</h1>
-<p>Записывайте ответы на 40 вопросов, отмечайте сложные задания звёздочкой и следите за прогрессом.</p>
-<a class="download" href="https://github.com/Su1rit9er/answers/releases/latest/download/answers.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M3 16v4h18v-4"/></svg>Скачать для Windows</a>
-<small>Windows 10/11 (x64) · Без установки<br>Answers 2.4.5 (176 КБ)</small>
+<h1>Listening practice notebook</h1>
+<p>Record your answers to 40 questions, star tricky ones and track your progress.</p>
+<a class="download" href="https://github.com/Su1rit9er/answers/releases/latest/download/answers.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M3 16v4h18v-4"/></svg>Download for Windows</a>
+<small><bdi>Windows 10/11 (x64)</bdi> · <span>No installation needed</span><br><bdi>Answers 2.4.5</bdi> <bdi id="size">(176 KB)</bdi></small>
 </section>
-<section class="gallery" aria-label="Снимки экрана Answers">
-<div class="switch" role="group" aria-label="Выберите экран">
-<button aria-pressed="true" data-src="1-sheet.png">Блокнот</button>
-<button aria-pressed="false" data-src="2-progress.png">Прогресс</button>
-<button aria-pressed="false" data-src="3-light.png">Светлая тема</button>
-<button aria-pressed="false" data-src="4-settings.png">Настройки</button>
+<section class="gallery" aria-label="Answers screenshots">
+<div class="switch" role="group" aria-label="Screenshots">
+<button aria-pressed="true" data-src="1-sheet.png">Notebook</button>
+<button aria-pressed="false" data-src="2-progress.png">Progress</button>
+<button aria-pressed="false" data-src="3-light.png">Light theme</button>
+<button aria-pressed="false" data-src="4-settings.png">Settings</button>
 </div>
-<img id="preview" width="1600" height="1000" role="button" tabindex="0" src="1-sheet.png" alt="Увеличить снимок экрана «Блокнот»">
+<img id="preview" width="1600" height="1000" role="button" tabindex="0" src="en-1-sheet.png" alt="Enlarge screenshot: Notebook">
 </section></main>
-<footer><a href="ThirdPartyNotices.txt">Лицензии компонентов</a></footer>
-<dialog aria-label="Снимок экрана"><button aria-label="Закрыть">×</button><img alt=""></dialog>
+<footer><a href="ThirdPartyNotices.txt">Third-party licenses</a></footer>
+<dialog aria-label="Screenshots"><button aria-label="Close">×</button><img alt=""></dialog>
 <script>
 const wave=document.querySelector('.wave')
 for(let side=0;side<2;side++){
@@ -83,12 +94,60 @@ for(let side=0;side<2;side++){
  wave.append(line)
 }
 const preview=document.querySelector('#preview'),modal=document.querySelector('dialog'),large=modal.querySelector('img')
-const options=document.querySelectorAll('.switch button')
-for(const option of options)option.onclick=()=>{
- for(const item of options)item.setAttribute('aria-pressed',String(item===option))
- preview.src=option.dataset.src
- preview.alt='Увеличить снимок экрана «'+option.textContent+'»'
+
+const translations = {
+  "en": "English|Language|Support|Email|Listening practice notebook|Record your answers to 40 questions, star tricky ones and track your progress.|Download for Windows|No installation needed|KB|Notebook|Progress|Light theme|Settings|Screenshots|Enlarge screenshot|Close|Third-party licenses",
+  "ru": "Русский|Язык|Поддержка|Почта|Блокнот для аудирования|Записывайте ответы на 40 вопросов, отмечайте сложные задания звёздочкой и следите за прогрессом.|Скачать для Windows|Без установки|КБ|Блокнот|Прогресс|Светлая тема|Настройки|Снимки экрана|Увеличить снимок|Закрыть|Лицензии компонентов",
+  "zh-Hans": "简体中文|语言|支持|电子邮件|听力练习笔记本|记录 40 道题的答案，给难题标星，查看练习进度。|下载 Windows 版|无需安装|KB|答题卡|进度|浅色主题|设置|应用截图|放大截图|关闭|第三方许可",
+  "hi": "हिन्दी|भाषा|सहायता|ईमेल|सुनने के अभ्यास की नोटबुक|40 सवालों के जवाब लिखें, मुश्किल सवालों पर तारा लगाएँ और अपनी प्रगति देखें।|Windows के लिए डाउनलोड करें|इंस्टॉल करने की ज़रूरत नहीं|KB|नोटबुक|प्रगति|हल्की थीम|सेटिंग्स|स्क्रीनशॉट|स्क्रीनशॉट बड़ा करें|बंद करें|थर्ड-पार्टी लाइसेंस",
+  "ar": "العربية|اللغة|الدعم|البريد الإلكتروني|دفتر تمارين الاستماع|دوّن إجاباتك عن 40 سؤالًا، وضع نجمة بجانب الأسئلة الصعبة وتابع تقدّمك.|تنزيل لنظام Windows|لا يحتاج إلى تثبيت|كيلوبايت|الدفتر|التقدم|المظهر الفاتح|الإعدادات|لقطات الشاشة|تكبير لقطة الشاشة|إغلاق|تراخيص الجهات الخارجية",
+  "es": "Español|Idioma|Soporte|Correo|Cuaderno de comprensión auditiva|Anota tus respuestas a 40 preguntas, marca las más difíciles con una estrella y sigue tu progreso.|Descargar para Windows|Sin instalación|KB|Cuaderno|Progreso|Tema claro|Ajustes|Capturas de pantalla|Ampliar captura|Cerrar|Licencias de terceros",
+  "vi": "Tiếng Việt|Ngôn ngữ|Hỗ trợ|Email|Sổ tay luyện nghe|Ghi câu trả lời cho 40 câu hỏi, đánh dấu sao cho câu khó và theo dõi tiến độ của bạn.|Tải xuống cho Windows|Không cần cài đặt|KB|Sổ tay|Tiến độ|Giao diện sáng|Cài đặt|Ảnh chụp màn hình|Phóng to ảnh|Đóng|Giấy phép của bên thứ ba",
+  "ur": "اردو|زبان|مدد|ای میل|سننے کی مشق کے لیے نوٹ بک|40 سوالوں کے جواب لکھیں، مشکل سوالوں پر ستارہ لگائیں اور اپنی پیش رفت دیکھیں۔|Windows کے لیے ڈاؤن لوڈ کریں|انسٹال کرنے کی ضرورت نہیں|کلو بائٹ|نوٹ بک|پیش رفت|ہلکی تھیم|ترتیبات|اسکرین شاٹس|اسکرین شاٹ بڑا کریں|بند کریں|فریق ثالث کے لائسنس"
 }
+const find = selector => document.querySelector(selector)
+const picker = find('select')
+const options = document.querySelectorAll('.switch button')
+let current = 0
+function showScreen(index) {
+ current = index
+ const code = picker.value
+ const selected = options[index]
+ options.forEach(item => item.setAttribute('aria-pressed',String(item===selected)))
+ preview.src = (code==='ru' ? '' : code+'-') + selected.dataset.src
+ preview.alt = translations[code].split('|')[14] + ' · ' + selected.textContent
+}
+function setLanguage(code) {
+ picker.value = code
+ const [,language,support,email,title,description,download,portable,kb,book,progress,light,settings,screens,,close,licenses] = translations[code].split('|')
+ document.documentElement.lang = code
+ document.documentElement.dir = code==='ar'||code==='ur' ? 'rtl' : 'ltr'
+ document.title = 'Answers | ' + title
+ find('meta[name=description]').content = description
+ picker.setAttribute('aria-label',language)
+ find('nav').setAttribute('aria-label',support)
+ find('nav span').textContent = support
+ find('nav a').lastChild.nodeValue = email
+ find('nav a').setAttribute('aria-label',email)
+ find('h1').textContent = title
+ find('p').textContent = description
+ find('.download').lastChild.nodeValue = download
+ find('small span').textContent = portable
+ find('#size').textContent = '(176 '+kb+')'
+ options.forEach((item,i)=>item.textContent=[book,progress,light,settings][i])
+ for(const element of [find('.gallery'),find('.switch'),modal]) element.setAttribute('aria-label',screens)
+ find('dialog button').setAttribute('aria-label',close)
+ find('footer a').textContent = licenses
+ showScreen(current)
+}
+options.forEach((item,index)=>item.onclick=()=>showScreen(index))
+picker.onchange=()=>{
+ setLanguage(picker.value)
+ try {localStorage.setItem('answers.language',picker.value)} catch {}
+}
+let saved
+try {saved=localStorage.getItem('answers.language')} catch {}
+setLanguage(Object.hasOwn(translations,saved) ? saved : 'en')
 preview.onclick=()=>{
  large.src=preview.src
  large.alt=document.querySelector('[aria-pressed=true]').textContent
