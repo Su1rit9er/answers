@@ -114,7 +114,7 @@ html[lang=ur] :is(button,a,p,small){line-height:2}
 <button aria-pressed="false" data-src="3-light.png">Light theme</button>
 <button aria-pressed="false" data-src="4-settings.png">Settings</button>
 </div>
-<img id="preview" width="1600" height="1000" role="button" tabindex="0" src="en-1-sheet.png" alt="Enlarge screenshot: Notebook">
+<img id="preview" width="1600" height="1000" role="button" tabindex="0" src="screenshots-v246/en-1-sheet.png" alt="Enlarge screenshot: Notebook">
 </section></main>
 <footer><a href="ThirdPartyNotices.txt">Third-party licenses</a></footer>
 <dialog aria-label="Screenshots"><button aria-label="Close">×</button><img alt=""></dialog>
@@ -162,7 +162,7 @@ function showScreen(index) {
  const code = picker.value
  const selected = options[index]
  options.forEach(item => item.setAttribute('aria-pressed',String(item===selected)))
- preview.src = (code==='ru' ? '' : code+'-') + selected.dataset.src
+ preview.src = 'screenshots-v246/' + (code==='ru' ? '' : code+'-') + selected.dataset.src
  preview.alt = translations[code].split('|')[14] + ' · ' + selected.textContent
 }
 function setLanguage(code) {
