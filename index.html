@@ -105,7 +105,7 @@ html[lang=ur] :is(button,a,p,small){line-height:2}
 <h1>Listening practice notebook</h1>
 <p>Record your answers to 40 questions, star tricky ones and track your progress.</p>
 <a class="download" href="https://github.com/Su1rit9er/answers/releases/latest/download/answers.exe" onclick="if(typeof ym==='function') ym(115173792,'reachGoal','download_click')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M3 16v4h18v-4"/></svg>Download for Windows</a>
-<small><bdi>Windows 10/11 (x64)</bdi> · <span>No installation needed</span><br><bdi>Answers 2.4.6</bdi> <bdi id="size">(186 KB)</bdi></small>
+<small><bdi>Windows 10/11 (x64)</bdi> · <span>No installation needed</span><br><bdi>Answers 2.4.7</bdi> <bdi id="size">(195 KB)</bdi></small>
 </section>
 <section class="gallery" aria-label="Answers screenshots">
 <div class="switch" role="group" aria-label="Screenshots">
@@ -114,7 +114,7 @@ html[lang=ur] :is(button,a,p,small){line-height:2}
 <button aria-pressed="false" data-src="3-light.png">Light theme</button>
 <button aria-pressed="false" data-src="4-settings.png">Settings</button>
 </div>
-<img id="preview" width="1600" height="1000" role="button" tabindex="0" src="screenshots-v246/en-1-sheet.png" alt="Enlarge screenshot: Notebook">
+<img id="preview" width="1600" height="1000" role="button" tabindex="0" src="screenshots-v247/en-1-sheet.png" alt="Enlarge screenshot: Notebook">
 </section></main>
 <footer><a href="ThirdPartyNotices.txt">Third-party licenses</a></footer>
 <dialog aria-label="Screenshots"><button aria-label="Close">×</button><img alt=""></dialog>
@@ -162,7 +162,7 @@ function showScreen(index) {
  const code = picker.value
  const selected = options[index]
  options.forEach(item => item.setAttribute('aria-pressed',String(item===selected)))
- preview.src = 'screenshots-v246/' + (code==='ru' ? '' : code+'-') + selected.dataset.src
+ preview.src = 'screenshots-v247/' + (code==='ru' ? '' : code+'-') + selected.dataset.src
  preview.alt = translations[code].split('|')[14] + ' · ' + selected.textContent
 }
 function setLanguage(code) {
@@ -183,7 +183,7 @@ function setLanguage(code) {
  find('p').textContent = description
  find('.download').lastChild.nodeValue = download
  find('small span').textContent = portable
- find('#size').textContent = '(186 '+kb+')'
+ find('#size').textContent = '(195 '+kb+')'
  options.forEach((item,i)=>item.textContent=[book,progress,light,settings][i])
  for(const element of [find('.gallery'),find('.switch'),modal]) element.setAttribute('aria-label',screens)
  find('dialog button').setAttribute('aria-label',close)
