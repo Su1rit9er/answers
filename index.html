@@ -107,7 +107,7 @@ html[lang=ur] :is(button,a,p,small){line-height:2}
 <h1>Listening practice notebook</h1>
 <p>Record your answers to 40 questions, star tricky ones and track your progress.</p>
 <a class="download" href="https://github.com/Su1rit9er/answers/releases/latest/download/answers.exe" onclick="if(typeof ym==='function') ym(115173792,'reachGoal','download_click')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M3 16v4h18v-4"/></svg>Download for Windows</a>
-<small><bdi>Windows 10/11 (x64)</bdi> · <span>No installation needed</span><br><bdi>Answers 2.4.7</bdi> <bdi id="size">(195 KB)</bdi></small>
+<small><bdi>Windows 10/11 (x64)</bdi> · <span>No installation needed</span><br><bdi>Answers 2.4.8.10</bdi> <bdi id="size">(236 KB)</bdi></small>
 </section>
 <section class="gallery" aria-label="Answers screenshots">
 <div class="switch" role="group" aria-label="Screenshots">
@@ -185,7 +185,7 @@ function setLanguage(code) {
  find('p').textContent = description
  find('.download').lastChild.nodeValue = download
  find('small span').textContent = portable
- find('#size').textContent = '(195 '+kb+')'
+ find('#size').textContent = '(236 '+kb+')'
  options.forEach((item,i)=>item.textContent=[book,progress,light,settings][i])
  for(const element of [find('.gallery'),find('.switch'),modal]) element.setAttribute('aria-label',screens)
  find('dialog button').setAttribute('aria-label',close)
